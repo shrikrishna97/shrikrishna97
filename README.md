@@ -29,6 +29,17 @@ Hi, I’m Shri Krishna Pandey
 
 ---
 
+### 🌐 Live Study Portals (IITM BS Degree)
+
+Free, interactive portals with weekly notes, exam revision tracks, and hands-on HTML visualizers:
+
+| Portal | Live Website | Repository |
+|---|---|---|
+| **App Development (MAD-1 & MAD-2)** — Notes, 10+ Visualizers, Project Guides & 18-Q Self-Check | [Open AppDev Portal →](https://shrikrishna97.github.io/Resources-App-Dev/) | [Resources-App-Dev](https://github.com/shrikrishna97/Resources-App-Dev) |
+| **Computational Thinking** — Weeks 1–11 Live Notes, Revision Guides & Visualizers | [Open CT Portal →](https://shrikrishna97.github.io/Computational-Thinking/) | [Computational-Thinking](https://github.com/shrikrishna97/Computational-Thinking) |
+
+---
+
 ### 🔭 What I'm Up To
 
 - 🏗️ Building web apps that make **learning data science more accessible**
